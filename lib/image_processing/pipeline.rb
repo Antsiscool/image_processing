@@ -2,7 +2,7 @@ require "tempfile"
 
 module ImageProcessing
   class Pipeline
-    DEFAULT_FORMAT = "jpg"
+    DEFAULT_FORMAT = "jpg".freeze
 
     attr_reader :loader, :saver, :format, :operations, :processor, :destination
 

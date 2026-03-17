@@ -23,6 +23,8 @@ module ImageProcessing
                                                    [-1, 32, -1],
                                                    [-1, -1, -1]], 24
 
+      Ractor.make_shareable(SHARPEN_MASK)
+
 
       # Loads the image on disk into a Vips::Image object. Accepts additional
       # loader-specific options (e.g. interlacing). Afterwards auto-rotates the

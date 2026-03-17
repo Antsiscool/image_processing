@@ -29,6 +29,7 @@ module ImageProcessing
 
       # Default sharpening parameters used on generated thumbnails.
       SHARPEN_PARAMETERS = { radius: 0, sigma: 1 }
+      Ractor.make_shareable(SHARPEN_PARAMETERS)
 
       # Initializes the image on disk into a MiniMagick::Tool object. Accepts
       # additional options related to loading the image (e.g. geometry).

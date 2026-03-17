@@ -100,5 +100,7 @@ module ImageProcessing
       operations: [],
       processor:  nil,
     }.freeze
+
+    Ractor.make_shareable(DEFAULT_OPTIONS)
   end
 end
